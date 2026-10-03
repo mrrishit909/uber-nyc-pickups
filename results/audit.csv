@@ -1,0 +1,25 @@
+check,value
+2014 rows: apr,564516
+2014 rows: may,652435
+2014 rows: jun,663844
+2014 rows: jul,796121
+2014 rows: aug,829275
+2014 rows: sep,1028136
+2014 rows,4534327
+2014 first pickup,201404010000
+2014 last pickup,201409302259
+2014 rows in the wrong month's file,0
+2014 rows with seconds other than 0,0
+"2014 exact duplicate rows (same minute, place and base)",82581
+2014 pickups outside the city box,29749
+2014 base codes,5
+2014 pickups with a blank field,0
+2015 rows,14270479
+2015 first pickup,201501010000
+2015 last pickup,201506302359
+2015 dispatching base codes,8
+2015 pickups with no affiliated base,162195
+zone lookup rows,265
+2015 zone ids missing from the lookup,0
+2015 pickups in zones the lookup calls Unknown,6264
+zone lookup: boroughs and other areas,7

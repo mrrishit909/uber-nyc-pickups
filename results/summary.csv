@@ -1,0 +1,26 @@
+key,value
+pickups_2014,4534327
+pickups_2015,14270479
+weekday_peak_hour,17
+weekday_peak_per_day,1998.6641221374045
+weekend_peak_hour,16
+weekend_peak_per_day,1472.1153846153845
+busiest_weekday_hour,Thursday 17
+busiest_weekday_hour_per_day,2180.923076923077
+weekday_peak_over_4am,6.232444656034278
+weekday_4am_per_day,320.68702290076334
+busiest_day,2014-09-13
+busiest_day_pickups,43205
+quietest_day,2014-05-26
+quietest_day_pickups,10202
+growth_apr_sep_2014,0.8212699020045491
+growth_jan_jun_2015,0.44175123259738336
+per_day_growth_apr_sep_2014,0.8212699020045489
+per_day_growth_jan_jun_2015,0.48980960701729614
+manhattan_share_2015,0.7267492562793443
+manhattan_share_jan_2015,0.7471973860183304
+manhattan_share_jun_2015,0.7085596019730945
+top_zone,Midtown Center
+top_zone_share,0.03228567170029822
+top10_zones_share,0.2469339676684994
+zones_with_pickups,262

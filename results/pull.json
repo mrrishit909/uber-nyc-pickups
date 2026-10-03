@@ -1,0 +1,53 @@
+{
+  "pulled": "2026-10-03",
+  "files": {
+    "uber-raw-data-apr14.csv": {
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/uber-tlc-foil-response/c875c79a275179591eef062050faf77db1020563/uber-trip-data/uber-raw-data-apr14.csv",
+      "bytes": 26110064,
+      "rows": 564516,
+      "sha256": "4c92b95b9918e73ae84bade0bffef6e758e792c247469523130d3c1ad7b646e0"
+    },
+    "uber-raw-data-may14.csv": {
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/uber-tlc-foil-response/c875c79a275179591eef062050faf77db1020563/uber-trip-data/uber-raw-data-may14.csv",
+      "bytes": 30174084,
+      "rows": 652435,
+      "sha256": "3940ebee250998e32e810fed596fa2e5ac170e6926e0da43b977b6f76c6921e9"
+    },
+    "uber-raw-data-jun14.csv": {
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/uber-tlc-foil-response/c875c79a275179591eef062050faf77db1020563/uber-trip-data/uber-raw-data-jun14.csv",
+      "bytes": 30695600,
+      "rows": 663844,
+      "sha256": "ca999fb126a068a429c266d6781b1e8825b2acc1c74644481222ca6f01dbb557"
+    },
+    "uber-raw-data-jul14.csv": {
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/uber-tlc-foil-response/c875c79a275179591eef062050faf77db1020563/uber-trip-data/uber-raw-data-jul14.csv",
+      "bytes": 36870544,
+      "rows": 796121,
+      "sha256": "42bc47c906a3d17b2b4f9543594ab300db9ac5f8bbb7a6060d215fa30a8c62c2"
+    },
+    "uber-raw-data-aug14.csv": {
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/uber-tlc-foil-response/c875c79a275179591eef062050faf77db1020563/uber-trip-data/uber-raw-data-aug14.csv",
+      "bytes": 38324585,
+      "rows": 829275,
+      "sha256": "710e5766a8f2c13cfa9fd1dda30a4f6c5cba1b964a1efeb7087df0085a86f091"
+    },
+    "uber-raw-data-sep14.csv": {
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/uber-tlc-foil-response/c875c79a275179591eef062050faf77db1020563/uber-trip-data/uber-raw-data-sep14.csv",
+      "bytes": 47540750,
+      "rows": 1028136,
+      "sha256": "3c7bda88de4106b5ebeb489545a17b09133a6e5c0efde71d9666d0ee14b7b7d9"
+    },
+    "uber-raw-data-janjune-15.csv.zip": {
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/uber-tlc-foil-response/c875c79a275179591eef062050faf77db1020563/uber-trip-data/uber-raw-data-janjune-15.csv.zip",
+      "bytes": 70655400,
+      "rows": 14270479,
+      "sha256": "b85c7373ce0b0186eb204e14600033033abf0b2ce47cc97b4ca59e1ec6ec8bec"
+    },
+    "taxi-zone-lookup.csv": {
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/uber-tlc-foil-response/c875c79a275179591eef062050faf77db1020563/uber-trip-data/taxi-zone-lookup.csv",
+      "bytes": 7714,
+      "rows": 265,
+      "sha256": "5dc91d7d4eb133ca6ce612a0ca9919383baf3193d879311ea459a10dd646e076"
+    }
+  }
+}
