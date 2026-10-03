@@ -3,7 +3,7 @@
     ./venv/bin/python analyze.py
         -> results/audit.csv  hour_weekday.csv  weekday.csv  daily_2014.csv  monthly.csv  boroughs_2015.csv  zones_2015.csv  summary.csv
 
-2014: 4,534,327 pickups, April to September, with the minute, a latitude and longitude (rounded to about 100 metres) and a TLC base code. 2015: 14,270,479 pickups, January to June, with the second, the dispatching and affiliated base codes
+2014: 4,534,327 pickups, April to September, with the minute, a latitude and longitude (to four decimals, about 10 metres) and a TLC base code. 2015: 14,270,479 pickups, January to June, with the second, the dispatching and affiliated base codes
 and a taxi zone id, which the zone lookup turns into a borough and a zone name. Pickups are counted, never sampled. "Per day" divides a count by the number of days it covers (for a weekday and hour, the number of such weekdays in April to September 2014).
 The box that "inside the city" means for the audit is latitude 40.49 to 40.92 and longitude -74.27 to -73.68 (the five boroughs, with a margin).
 """
